@@ -56,16 +56,16 @@
     <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.ExpressApp" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.ExpressApp.ConditionalAppearance" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.ExpressApp.Security.Xpo" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.ExpressApp.Validation" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.ExpressApp.ReportsV2" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.ExpressApp.Xpo" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.Persistent.Base" Version="25.2.1-alpha-25302" />
-    <PackageReference Include="DevExpress.Persistent.BaseImpl.Xpo" Version="25.2.1-alpha-25302" />
+    <PackageReference Include="DevExpress.ExpressApp" Version="25.2.12" />
+    <PackageReference Include="DevExpress.ExpressApp.ConditionalAppearance" Version="25.2.12" />
+    <PackageReference Include="DevExpress.ExpressApp.Security.Xpo" Version="25.2.12" />
+    <PackageReference Include="DevExpress.ExpressApp.Validation" Version="25.2.12" />
+    <PackageReference Include="DevExpress.ExpressApp.ReportsV2" Version="25.2.12" />
+    <PackageReference Include="DevExpress.ExpressApp.Xpo" Version="25.2.12" />
+    <PackageReference Include="DevExpress.Persistent.Base" Version="25.2.12" />
+    <PackageReference Include="DevExpress.Persistent.BaseImpl.Xpo" Version="25.2.12" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.ExpressApp.CodeAnalysis" Version="25.2.1-alpha-25302" />
+    <PackageReference Include="DevExpress.ExpressApp.CodeAnalysis" Version="25.2.12" />
   </ItemGroup>
 </Project>
